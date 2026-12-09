@@ -1,6 +1,6 @@
    {
-     "version": "1.0.0",
+       "version": "1.0.1",
      "build_number": 1,
-     "download_url": "https://github.com/teguhocta15-sketch/Update-Paman-Sync/releases/download/1.0.8/Paman_Sync_1.0.0.zip",
-     "notes": "Pembaruan Paman Sync versi 1.0.0."
+       "download_url": "https://github.com/teguhocta15-sketch/Update-Paman-Sync/releases/download/1.0.1/Paman_Sync_1.0.1.zip",
+       "notes": "Menambahkan pengaturan tinggi jendela mirroring untuk USB dan Wireless."
    }
