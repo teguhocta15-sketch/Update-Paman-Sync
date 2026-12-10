@@ -1,6 +1,6 @@
 {
-  "version": "1.0.4",
+  "version": "1.0.5",
   "build_number": 1,
-  "download_url": "https://github.com/teguhocta15-sketch/Update-Paman-Sync/releases/download/1.0.4/Paman_Sync_1.0.4.zip",
-  "notes": "Perbaikan deteksi IP wireless ADB, penanganan timeout, dan aturan firewall installer."
+  "download_url": "https://github.com/teguhocta15-sketch/Update-Paman-Sync/releases/download/1.0.5/Paman_Sync_1.0.5.zip",
+  "notes": "Perbaikan startup, loading screen, pemeriksaan WebView2, dan ketahanan bridge aplikasi."
 }
