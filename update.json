@@ -1,5 +1,5 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.2",
   "build_number": 1,
   "download_url": "https://github.com/teguhocta15-sketch/Update-Paman-Sync/releases/download/1.0.3/Paman_Sync_1.0.3.zip",
   "notes": "Perbaikan deteksi IP wireless ADB dan penanganan timeout."
